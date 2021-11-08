@@ -7,11 +7,11 @@
 
     std::shared_ptr<lexpp::SyntaxParser> parser = std::make_shared<lexpp::SyntaxParser>(data);
 
-## Parsing the data
+### Parsing the data
 
     lexpp::lex(parser);
 
-## Displaying the Result
+### Displaying the Result
 
     std::cout << std::setfill(' ') << std::left;
     std::cout << std::setw(30) << "Token" << std::setw(30) << "Type" << std::endl;
