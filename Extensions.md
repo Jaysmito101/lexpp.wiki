@@ -13,7 +13,7 @@ You need to define `LEXPP_IMPLEMENTATION` before including any extension like yo
 Here is a list of all existing extensions( also some that will be added very soon ) and what they can do : 
 
 - [x] [syntax_parser.h](https://github.com/Jaysmito101/lexpp/blob/master/extensions/syntax_parser.h) ([Docs](https://github.com/Jaysmito101/lexpp/wiki/Syntax-Parser-Extension)) - This can tokenize the source code of any programming language into tokens which are customizable. 
-- [x] [xml_parser.h](https://github.com/Jaysmito101/lexpp/blob/master/extensions/xml_parser.h) - Parse XML Files
+- [x] [xml_parser.h](https://github.com/Jaysmito101/lexpp/blob/master/extensions/xml_parser.h) ([Docs](https://github.com/Jaysmito101/lexpp/wiki/XML-Parser)) - Parse XML Files
 - [ ] json_parser.h - Parse JSON Files
 - [ ] html_parser.h - Parse HTML
 - [ ] ip_parser.h - Parse IP Addresses from a list (text format)
